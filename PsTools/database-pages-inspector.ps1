@@ -151,7 +151,6 @@ $script:CellSize = 14
 $script:CellGap = 2
 $script:ColsPerRow = 32
 
-# --- Form ---
 $form = New-Object System.Windows.Forms.Form
 $form.Text = "SQL Server MDF/NDF Pages Inspector"
 $form.Size = New-Object System.Drawing.Size(1280, 880)
